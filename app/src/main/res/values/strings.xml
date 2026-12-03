@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Settings</string>
+    <string name="accessibility_service_label">AssistiveTouch</string>
+    <string name="accessibility_service_description">Provides an on-screen AssistiveTouch floating menu to perform Home, Notification Shade, Quick Settings, Lock Screen, Screenshot, and saved custom multi-touch gestures across any app on your device.</string>
+</resources>

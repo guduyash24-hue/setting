@@ -1,0 +1,6 @@
+{
+  "name": "Settings",
+  "description": "Interactive iOS Settings replica with full Accessibility, AssistiveTouch, custom gesture recording, connectivity, display, privacy, and system controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
